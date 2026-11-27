@@ -13,6 +13,15 @@ Run `HostPrep.ps1` first, then hand the generated CSV to `Commission-VCFHosts.ps
 
 ---
 
+## Step-by-step guide
+
+The VCF 9 deployment guide on vcf-planning.hollebollevsan.nl uses these scripts wherever hosts are prepared and commissioned:
+
+- [Host Commissioning, 4. Scripted: VCFHostPreparation](https://vcf-planning.hollebollevsan.nl/docs/40-host-commissioning/#4-scripted-vcfhostpreparation): what `HostPrep.ps1` and `Commission-VCFHosts.ps1` do, in which order, next to commissioning by hand in the vSphere Client.
+- [Workload Domain Creation, 2. Manual: commission the hosts](https://vcf-planning.hollebollevsan.nl/docs/23-workload-domain-creation/#2-manual--commission-the-hosts): the hosts a new workload domain needs.
+
+---
+
 ## HostPrep.ps1
 
 ### What it does
