@@ -342,3 +342,7 @@ Once your hosts are commissioned into SDDC Manager, use the scripts in [VCFJsonS
 ## Author
 
 Paul van Dieen — [hollebollevsan.nl](https://www.hollebollevsan.nl)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
